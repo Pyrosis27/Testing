@@ -1,0 +1,7 @@
+# Ignore the hidden terraform plugins folder
+.terraform/
+
+# Ignore terraform state files
+*.tfstate
+*.tfstate.backup
+.terraform.tfstate.lock.info
